@@ -1,0 +1,15 @@
+﻿# .NET
+bin/
+obj/
+.vs/
+.idea/
+*.user
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+
+# Env / Secrets
+.env
+appsettings.Development.json
